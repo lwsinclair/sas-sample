@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cars_acura",
+  "source_file": "test1.sas",
+  "source_blob_sha": "99f3047db4f4404a585ae97f2b9dd9c35a0594fa",
+  "source_commit": "0c9ae8f239ff16b0a4a9b9a0e81d8101fb651eb3",
+  "tier": "real_data",
+  "notes": "Filters sashelp.cars for Acura make; adapted from test1.sas by replacing external libname path with work library so it runs without local filesystem access"
+}

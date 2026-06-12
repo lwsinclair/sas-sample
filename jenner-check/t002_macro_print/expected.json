@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T06:25:45Z",
+  "_captured_run_id": "r_019eba81c18178b3be985e6cb12c25b6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT data=Sashelp.class",
+    "NOTE: PROC PRINT completed: 10 observations printed, 5 variables",
+    "NOTE: PROC PRINT data=Sashelp.cars",
+    "NOTE: PROC PRINT completed: 10 observations printed, 15 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_macro_print",
+  "source_file": "macro.sas",
+  "source_blob_sha": "6631c3c3d934373eb592bc38e83541005dccc89e",
+  "source_commit": "0c9ae8f239ff16b0a4a9b9a0e81d8101fb651eb3",
+  "tier": "real_data",
+  "notes": "Exercises the %print macro from macro.sas; added two callers (%print(class) and %print(cars)) to demonstrate the macro works against sashelp tables"
+}
